@@ -11,4 +11,4 @@ Each card will have different colors to increase the game's diversity. There are
 Card type determines the effect of your card. An 'Attack' card (sword symbol) will activate its effect when it's used in an attack, while the 'Defense' card (shield symbol) will activate its effect when a card attacks it.
 
 ## Effect
-A card has different effects depending on its type. There are 4 [effects](https://github.com/Llyme/Sparrow/wiki/Effects) currently in the game.
+A card has different effects depending on its type. These effects will activate when the [conditions](https://github.com/Llyme/Sparrow/wiki/Mechanics#type) are met. Hovering over a card will explain its effect. There are currently 4 effects in the game.
